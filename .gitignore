@@ -1,0 +1,18 @@
+# Build output
+build/
+_obsolete/
+*.o
+*.out
+
+# Profiler / sanitizer dumps
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+core.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
