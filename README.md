@@ -1,7 +1,7 @@
 # Parallel Algorithms 2
 
 Credit tasks from the Parallel Algorithms 2 course, written in CUDA C++17.
-Built and tested on Fedora Linux with CUDA 13 on an RTX 3050 (sm_86).
+Built and tested on Fedora Linux with CUDA 12 on an RTX 3050 (sm_86).
 
 ## Building
 
